@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Horizon - Event Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <div class="header-container">
+            <h1>Event Horizon</h1>
+            <p>Simple Event Management System</p>
+        </div>
+    </header>
+
+    <main class="main-container">
+        
+        <section class="search-section">
+            <label for="search-input">Search Events:</label>
+            <input type="text" id="search-input" placeholder="Type event name or date to filter...">
+        </section>
+
+        <div class="content-layout">
+            
+            <section class="form-section">
+                <h2>Add New Event</h2>
+                
+                <!-- Validation warning message container -->
+                <div id="warning-message" class="warning-box hidden">
+                    Please fill out all fields before adding the event.
+                </div>
+
+                <form id="event-form">
+                    <div class="form-group">
+                        <label for="event-name">Event Name:</label>
+                        <input type="text" id="event-name" placeholder="Enter name of the event">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="event-date">Event Date:</label>
+                        <input type="date" id="event-date">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="event-desc">Event Description:</label>
+                        <textarea id="event-desc" rows="4" placeholder="Describe the details of the event"></textarea>
+                    </div>
+
+                    <button type="submit" id="add-btn">Add Event</button>
+                </form>
+            </section>
+
+            <section class="list-section">
+                <h2>Upcoming and Past Events</h2>
+                <div id="events-container">
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Event Horizon. All Rights Reserved.</p>
+        <p>Submitted by: Muhammad Saad Afridi | 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,274 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f9;
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* Header Section Styling */
+header {
+    background-color: #1a5276; /* Standard deep blue */
+    color: #ffffff;
+    padding: 20px 0;
+    text-align: center;
+    border-bottom: 4px solid #113f5c;
+}
+
+.header-container h1 {
+    font-size: 2.2rem;
+    margin-bottom: 5px;
+}
+
+.header-container p {
+    font-size: 1rem;
+    font-style: italic;
+    color: #d4e6f1;
+}
+
+/* Main Content Container */
+.main-container {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* Search Bar Styling */
+.search-section {
+    background-color: #ffffff;
+    padding: 15px 20px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.search-section label {
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.search-section input {
+    flex-grow: 1;
+    padding: 8px 12px;
+    font-size: 1rem;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+}
+
+.search-section input:focus {
+    outline: none;
+    border-color: #1a5276;
+}
+
+/* Two-Column Layout using Grid */
+.content-layout {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 30px;
+    align-items: start;
+}
+
+/* Form and Section Box Styling */
+.form-section, .list-section {
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.08);
+}
+
+.form-section h2, .list-section h2 {
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+    color: #1a5276;
+    border-bottom: 2px solid #eeeeee;
+    padding-bottom: 8px;
+}
+
+/* Form Fields Styling */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 0.95rem;
+}
+
+.form-group input, 
+.form-group textarea {
+    width: 100%;
+    padding: 8px 10px;
+    font-size: 0.95rem;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.form-group input:focus, 
+.form-group textarea:focus {
+    outline: none;
+    border-color: #1a5276;
+}
+
+/* Submit Button Styling */
+#add-btn {
+    width: 100%;
+    background-color: #27ae60; /* Simple Green Button */
+    color: white;
+    padding: 10px;
+    font-size: 1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+#add-btn:hover {
+    background-color: #219150;
+}
+
+/* Warning Message Styling */
+.warning-box {
+    background-color: #fadbd8;
+    color: #78281f;
+    border: 1px solid #f1948a;
+    padding: 10px 15px;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Event List Cards Container */
+#events-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Event Card Base Styling */
+.event-card {
+    border: 1px solid #dddddd;
+    border-radius: 6px;
+    padding: 15px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Hover effect on event cards */
+.event-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Different backgrounds for upcoming and past events */
+.event-card.upcoming {
+    background-color: #eaf2f8; /* Light blue */
+    border-left: 6px solid #2980b9;
+}
+
+.event-card.past {
+    background-color: #eaecee; /* Light gray */
+    border-left: 6px solid #7f8c8d;
+    color: #555555;
+}
+
+/* Card content styling */
+.event-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+    color: #2c3e50;
+}
+
+.event-card.past h3 {
+    color: #555555;
+}
+
+.event-date {
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: #2980b9;
+    margin-bottom: 10px;
+}
+
+.event-card.past .event-date {
+    color: #7f8c8d;
+}
+
+.event-desc {
+    font-size: 0.95rem;
+    margin-bottom: 15px;
+    word-wrap: break-word;
+}
+
+/* Delete Button Styling */
+.delete-btn {
+    background-color: #cb4335; /* Simple Red Button */
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.delete-btn:hover {
+    background-color: #b03a2e;
+}
+
+footer {
+    background-color: #2c3e50;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 50px;
+    font-size: 0.9rem;
+    border-top: 4px solid #1a252f;
+}
+
+footer p {
+    margin-bottom: 5px;
+}
+
+@media (max-width: 800px) {
+    .content-layout {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+
+@media (max-width: 500px) {
+    .main-container {
+        margin: 15px auto;
+        padding: 0 10px;
+    }
+    
+    .search-section {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+    }
+    
+    .header-container h1 {
+        font-size: 1.8rem;
+    }
+}
